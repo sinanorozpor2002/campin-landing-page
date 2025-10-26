@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="icon" type="image/png" href="./image/app-icon.png" />
+    <link rel="stylesheet" href="styles/reset.css" />
+    <link rel="stylesheet" href="styles/fonts.css" />
+    <link rel="stylesheet" href="styles/grid.css" />
+    <link rel="stylesheet" href="styles/app.css" />
+    <link rel="stylesheet" href="styles/responsive.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <nav class="nav">
+          <div class="nav__wrapper">
+            <a href="#" class="app-logo"
+              ><img
+                src="image/svgs/logo.svg"
+                alt="Campin Web"
+                class="app-logo__img"
+            /></a>
+
+            <ul class="menu">
+              <li class="menu__item">
+                <a href="#" class="menu__link menu__link--active">Home</a>
+              </li>
+              <li class="menu__item">
+                <a href="#" class="menu__link">Destination</a>
+              </li>
+              <li class="menu__item">
+                <a href="#" class="menu__link">Near me</a>
+              </li>
+              <li class="menu__item">
+                <a href="#" class="menu__link">Events</a>
+              </li>
+              <li class="menu__item">
+                <a href="#" class="menu__link">Blog</a>
+              </li>
+              <li class="menu__item">
+                <a href="#" class="menu__link">Gallery</a>
+              </li>
+              <li class="menu__item">
+                <a href="#" class="menu__link">About</a>
+              </li>
+              <li class="menu__item">
+                <a href="#" class="menu__link">Contact us</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="nav_menu">
+            <ul class="mobile__menu">
+              <li class="mobile__menu__item">
+                <a href="#" class="mobile__menu__link">Home</a>
+              </li>
+              <li class="mobile__menu__item">
+                <a href="#" class="mobile__menu__link">Destination</a>
+              </li>
+              <li class="mobile__menu__item">
+                <a href="#" class="mobile__menu__link">Near me</a>
+              </li>
+              <li class="mobile__menu__item">
+                <a href="#" class="mobile__menu__link">Events</a>
+              </li>
+              <li class="mobile__menu__item">
+                <a href="#" class="mobile__menu__link">Blog</a>
+              </li>
+              <li class="mobile__menu__item">
+                <a href="#" class="mobile__menu__link">Gallery</a>
+              </li>
+              <li class="mobile__menu__item">
+                <a href="#" class="mobile__menu__link">About</a>
+              </li>
+              <li class="mobile__menu__item">
+                <a href="#" class="mobile__menu__link">Contact us</a>
+              </li>
+            </ul>
+
+            <div class="nav_menu__links">
+              <a href="#" class="nav_menu__link">Sing Up</a>
+              <a href="#" class="nav_menu__link nav_menu__link--border"
+                >Sing in
+              </a>
+            </div>
+          </div>
+
+          <div class="nav__links">
+            <a href="#" class="nav__link">Sing Up</a>
+            <a href="#" class="nav__link nav__link--border">Sing in </a>
+          </div>
+
+          <div class="nav__btn">
+            <span class="nav__btn-line"></span>
+          </div>
+        </nav>
+        <div class="header__content">
+          <h1 class="header-title">Find Yourself Outside.</h1>
+          <p class="header-caption">
+            Book unique camping experiences on over 300,000 campsites, cabins,
+            Rv parks, public parks and more.
+          </p>
+          <a href="#" class="header-content__link btn">Discover</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="container">
+        <section class="services">
+          <div class="service">
+            <img
+              class="service__img"
+              src="./image/svgs/fire.svg"
+              alt="img_fire"
+            />
+            <h2 class="service__title">Camping & Day Use</h2>
+            <p class="service__caption">
+              Retum to your favorite spot or discover a new one that's tight for
+              you.
+            </p>
+          </div>
+          <div class="service">
+            <img
+              class="service__img"
+              src="./image/svgs/tickets.svg"
+              alt="img_fire"
+            />
+            <h2 class="service__title">Tours & Tickets</h2>
+            <p class="service__caption">
+              Reserve tours and tickets to particlpate in events.
+            </p>
+          </div>
+          <div class="service">
+            <img
+              class="service__img"
+              src="./image/svgs/paper.svg"
+              alt="img_fire"
+            />
+            <h2 class="service__title">Permits</h2>
+            <p class="service__caption">
+              Obtain permits for access to high-demand locations.
+            </p>
+          </div>
+          <div class="service">
+            <img
+              class="service__img"
+              src="./image/svgs/fish.svg"
+              alt="img_fire"
+            />
+            <h2 class="service__title">Recreation Activites</h2>
+            <p class="service__caption">
+              Find the best spots for hunting, fishing & recreational shooting.
+            </p>
+          </div>
+        </section>
+        <section class="destinations">
+          <img
+            src="./image/svgs/destination.svg"
+            alt="destination"
+            class="destination__logo"
+          />
+          <h2 class="destination__title">Explore Destinations & Activities</h2>
+
+          <div class="destinations__places">
+            <div class="place">
+              <div class="place__banner">
+                <img class="place__img" src="./image/image1.jpg" alt="img1" />
+                <div class="place__like">
+                  <svg
+                    width="32px"
+                    height="32px"
+                    viewBox="0 0 24 24"
+                    fill="#e76f51"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M15.7 4C18.87 4 21 6.98 21 9.76C21 15.39 12.16 20 12 20C11.84 20 3 15.39 3 9.76C3 6.98 5.13 4 8.3 4C10.12 4 11.31 4.91 12 5.71C12.69 4.91 13.88 4 15.7 4Z"
+                      stroke="#e76f51"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="place__price">
+                  <p class="place__price-text">$36/night</p>
+                </div>
+              </div>
+              <h3 class="place__title">Secluded Forest Cabin</h3>
+              <p class="place__caption">
+                Escape the city life and enjoy a peaceful retreat surrounded by
+                trees and nature.
+              </p>
+              <a href="#" class="btn place__link">View Details</a>
+            </div>
+
+            <div class="place">
+              <div class="place__banner">
+                <img class="place__img" src="./image/image2.jpg" alt="img1" />
+                <div class="place__like">
+                  <svg
+                    width="32px"
+                    height="32px"
+                    viewBox="0 0 24 24"
+                    fill="#e76f51"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M15.7 4C18.87 4 21 6.98 21 9.76C21 15.39 12.16 20 12 20C11.84 20 3 15.39 3 9.76C3 6.98 5.13 4 8.3 4C10.12 4 11.31 4.91 12 5.71C12.69 4.91 13.88 4 15.7 4Z"
+                      stroke="#e76f51"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="place__price">
+                  <p class="place__price-text">$45/night</p>
+                </div>
+              </div>
+              <h3 class="place__title">Modern City Loft</h3>
+              <p class="place__caption">
+                Stylish and contemporary apartment located in the heart of the
+                bustling downtown area.
+              </p>
+              <a href="#" class="btn place__link">View Details</a>
+            </div>
+
+            <div class="place">
+              <div class="place__banner">
+                <img class="place__img" src="./image/image3.jpg" alt="img1" />
+                <div class="place__like">
+                  <svg
+                    width="32px"
+                    height="32px"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M15.7 4C18.87 4 21 6.98 21 9.76C21 15.39 12.16 20 12 20C11.84 20 3 15.39 3 9.76C3 6.98 5.13 4 8.3 4C10.12 4 11.31 4.91 12 5.71C12.69 4.91 13.88 4 15.7 4Z"
+                      stroke="#e76f51"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="place__price">
+                  <p class="place__price-text">$55/night</p>
+                </div>
+              </div>
+              <h3 class="place__title">Luxury Beachside Villa</h3>
+              <p class="place__caption">
+                Oceanfront property with stunning views and private access to a
+                beautiful sandy beach.
+              </p>
+              <a href="#" class="btn place__link">View Details</a>
+            </div>
+
+            <div class="place">
+              <div class="place__banner">
+                <img class="place__img" src="./image/image4.jpg" alt="img1" />
+                <div class="place__like">
+                  <svg
+                    width="32px"
+                    height="32px"
+                    viewBox="0 0 24 24"
+                    fill="#e76f51"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M15.7 4C18.87 4 21 6.98 21 9.76C21 15.39 12.16 20 12 20C11.84 20 3 15.39 3 9.76C3 6.98 5.13 4 8.3 4C10.12 4 11.31 4.91 12 5.71C12.69 4.91 13.88 4 15.7 4Z"
+                      stroke="#e76f51"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="place__price">
+                  <p class="place__price-text">$29/night</p>
+                </div>
+              </div>
+              <h3 class="place__title">Rustic Mountain Retreat</h3>
+              <p class="place__caption">
+                A cozy, charming getaway perfect for hiking and enjoying
+                panoramic mountain views.
+              </p>
+              <a href="#" class="btn place__link">View Details</a>
+            </div>
+
+            <div class="place">
+              <div class="place__banner">
+                <img class="place__img" src="./image/image5.jpg" alt="img1" />
+                <div class="place__like">
+                  <svg
+                    width="32px"
+                    height="32px"
+                    viewBox="0 0 24 24"
+                    fill="#e76f51"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M15.7 4C18.87 4 21 6.98 21 9.76C21 15.39 12.16 20 12 20C11.84 20 3 15.39 3 9.76C3 6.98 5.13 4 8.3 4C10.12 4 11.31 4.91 12 5.71C12.69 4.91 13.88 4 15.7 4Z"
+                      stroke="#e76f51"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="place__price">
+                  <p class="place__price-text">$38/night</p>
+                </div>
+              </div>
+              <h3 class="place__title">Desert Glamping Tent</h3>
+              <p class="place__caption">
+                Experience luxury camping under the stars in a quiet and unique
+                desert setting.
+              </p>
+              <a href="#" class="btn place__link">View Details</a>
+            </div>
+
+            <div class="place">
+              <div class="place__banner">
+                <img class="place__img" src="./image/image6.jpg" alt="img1" />
+                <div class="place__like">
+                  <svg
+                    width="32px"
+                    height="32px"
+                    viewBox="0 0 24 24"
+                    fill="#e76f51"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M15.7 4C18.87 4 21 6.98 21 9.76C21 15.39 12.16 20 12 20C11.84 20 3 15.39 3 9.76C3 6.98 5.13 4 8.3 4C10.12 4 11.31 4.91 12 5.71C12.69 4.91 13.88 4 15.7 4Z"
+                      stroke="#e76f51"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="place__price">
+                  <p class="place__price-text">$62/night</p>
+                </div>
+              </div>
+              <h3 class="place__title">Riverside Bungalow</h3>
+              <p class="place__caption">
+                A charming stay with a balcony overlooking a serene and flowing
+                river.
+              </p>
+              <a href="#" class="btn place__link">View Details</a>
+            </div>
+
+            <div class="place">
+              <div class="place__banner">
+                <img class="place__img" src="./image/image7.jpg" alt="img1" />
+                <div class="place__like">
+                  <svg
+                    width="32px"
+                    height="32px"
+                    viewBox="0 0 24 24"
+                    fill="#e76f51"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M15.7 4C18.87 4 21 6.98 21 9.76C21 15.39 12.16 20 12 20C11.84 20 3 15.39 3 9.76C3 6.98 5.13 4 8.3 4C10.12 4 11.31 4.91 12 5.71C12.69 4.91 13.88 4 15.7 4Z"
+                      stroke="#e76f51"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="place__price">
+                  <p class="place__price-text">$34/night</p>
+                </div>
+              </div>
+              <h3 class="place__title">Historical Downtown Flat</h3>
+              <p class="place__caption">
+                Stay in a beautifully preserved building in the historic center
+                of the city.
+              </p>
+              <a href="#" class="btn place__link">View Details</a>
+            </div>
+
+            <div class="place">
+              <div class="place__banner">
+                <img class="place__img" src="./image/image8.jpg" alt="img1" />
+                <div class="place__like">
+                  <svg
+                    width="32px"
+                    height="32px"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M15.7 4C18.87 4 21 6.98 21 9.76C21 15.39 12.16 20 12 20C11.84 20 3 15.39 3 9.76C3 6.98 5.13 4 8.3 4C10.12 4 11.31 4.91 12 5.71C12.69 4.91 13.88 4 15.7 4Z"
+                      stroke="#e76f51"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="place__price">
+                  <p class="place__price-text">$40/night</p>
+                </div>
+              </div>
+              <h3 class="place__title">Farmhouse Guesthouse</h3>
+              <p class="place__caption">
+                Enjoy an authentic rural experience with fresh air and local
+                produce.
+              </p>
+              <a href="#" class="btn place__link">View Details</a>
+            </div>
+
+            <div class="place">
+              <div class="place__banner">
+                <img class="place__img" src="./image/image9.jpg" alt="img1" />
+                <div class="place__like">
+                  <svg
+                    width="32px"
+                    height="32px"
+                    viewBox="0 0 24 24"
+                    fill="#e76f51"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M15.7 4C18.87 4 21 6.98 21 9.76C21 15.39 12.16 20 12 20C11.84 20 3 15.39 3 9.76C3 6.98 5.13 4 8.3 4C10.12 4 11.31 4.91 12 5.71C12.69 4.91 13.88 4 15.7 4Z"
+                      stroke="#e76f51"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="place__price">
+                  <p class="place__price-text">$50/night</p>
+                </div>
+              </div>
+              <h3 class="place__title">Executive Penthouse</h3>
+              <p class="place__caption">
+                High-end amenities and a spectacular rooftop terrace overlooking
+                the skyline.
+              </p>
+              <a href="#" class="btn place__link">View Details</a>
+            </div>
+
+            <div class="place">
+              <div class="place__banner">
+                <img class="place__img" src="./image/image10.jpg" alt="img1" />
+                <div class="place__like">
+                  <svg
+                    width="32px"
+                    height="32px"
+                    viewBox="0 0 24 24"
+                    fill="#e76f51"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M15.7 4C18.87 4 21 6.98 21 9.76C21 15.39 12.16 20 12 20C11.84 20 3 15.39 3 9.76C3 6.98 5.13 4 8.3 4C10.12 4 11.31 4.91 12 5.71C12.69 4.91 13.88 4 15.7 4Z"
+                      stroke="#e76f51"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="place__price">
+                  <p class="place__price-text">$32/night</p>
+                </div>
+              </div>
+              <h3 class="place__title">Cozy Lakeside Hut</h3>
+              <p class="place__caption">
+                Perfect spot for fishing, canoeing, and watching the sunset over
+                the water.
+              </p>
+              <a href="#" class="btn place__link">View Details</a>
+            </div>
+
+            <div class="place">
+              <div class="place__banner">
+                <img class="place__img" src="./image/image11.jpg" alt="img1" />
+                <div class="place__like">
+                  <svg
+                    width="32px"
+                    height="32px"
+                    viewBox="0 0 24 24"
+                    fill="#e76f51"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M15.7 4C18.87 4 21 6.98 21 9.76C21 15.39 12.16 20 12 20C11.84 20 3 15.39 3 9.76C3 6.98 5.13 4 8.3 4C10.12 4 11.31 4.91 12 5.71C12.69 4.91 13.88 4 15.7 4Z"
+                      stroke="#e76f51"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="place__price">
+                  <p class="place__price-text">$48/night</p>
+                </div>
+              </div>
+              <h3 class="place__title">Tropical Treehouse</h3>
+              <p class="place__caption">
+                An adventurous stay high up in the canopy with breathtaking
+                jungle views.
+              </p>
+              <a href="#" class="btn place__link">View Details</a>
+            </div>
+
+            <div class="place">
+              <div class="place__banner">
+                <img class="place__img" src="./image/image12.jpg" alt="img1" />
+                <div class="place__like">
+                  <svg
+                    width="32px"
+                    height="32px"
+                    viewBox="0 0 24 24"
+                    fill="#e76f51"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M15.7 4C18.87 4 21 6.98 21 9.76C21 15.39 12.16 20 12 20C11.84 20 3 15.39 3 9.76C3 6.98 5.13 4 8.3 4C10.12 4 11.31 4.91 12 5.71C12.69 4.91 13.88 4 15.7 4Z"
+                      stroke="#e76f51"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="place__price">
+                  <p class="place__price-text">$36/night</p>
+                </div>
+              </div>
+              <h3 class="place__title">Vineyard Guest Suite</h3>
+              <p class="place__caption">
+                Sip local wines and wander through the beautiful vineyards
+                surrounding your suite.
+              </p>
+              <a href="#" class="btn place__link">View Details</a>
+            </div>
+          </div>
+
+          <a href="#" class="btn destinations__btn">View all</a>
+        </section>
+
+        <section class="newsletter">
+          <div class="newsletter__content">
+            <h2 class="newsletter__title">let's stay in touch</h2>
+            <p class="newsletter__caption">
+              Get travel planning ideas, helpful tips, and stories form our
+              visitors delivered right to your inbox.
+            </p>
+
+            <div class="newsletter__email-box">
+              <form class="newsletter__form">
+                <svg
+                  height="32px"
+                  width="32px"
+                  class="newsletter__email-icon"
+                  version="1.1"
+                  id="_x32_"
+                  xmlns="http://www.w3.org/2000/svg"
+                  xmlns:xlink="http://www.w3.org/1999/xlink"
+                  viewBox="0 0 512 512"
+                  xml:space="preserve"
+                >
+                  <style type="text/css">
+                    .st0 {
+                      fill: #000000;
+                    }
+                  </style>
+                  <g>
+                    <path
+                      class="st0"
+                      d="M510.678,112.275c-2.308-11.626-7.463-22.265-14.662-31.054c-1.518-1.915-3.104-3.63-4.823-5.345
+		c-12.755-12.818-30.657-20.814-50.214-20.814H71.021c-19.557,0-37.395,7.996-50.21,20.814c-1.715,1.715-3.301,3.43-4.823,5.345
+		C8.785,90.009,3.63,100.649,1.386,112.275C0.464,116.762,0,121.399,0,126.087V385.92c0,9.968,2.114,19.55,5.884,28.203
+		c3.497,8.26,8.653,15.734,14.926,22.001c1.59,1.586,3.169,3.044,4.892,4.494c12.286,10.175,28.145,16.32,45.319,16.32h369.958
+		c17.18,0,33.108-6.145,45.323-16.384c1.718-1.386,3.305-2.844,4.891-4.43c6.27-6.267,11.425-13.741,14.994-22.001v-0.064
+		c3.769-8.653,5.812-18.171,5.812-28.138V126.087C512,121.399,511.543,116.762,510.678,112.275z M46.509,101.571
+		c6.345-6.338,14.866-10.175,24.512-10.175h369.958c9.646,0,18.242,3.837,24.512,10.175c1.122,1.129,2.179,2.387,3.112,3.637
+		L274.696,274.203c-5.348,4.687-11.954,7.002-18.696,7.002c-6.674,0-13.276-2.315-18.695-7.002L43.472,105.136
+		C44.33,103.886,45.387,102.7,46.509,101.571z M36.334,385.92V142.735L176.658,265.15L36.405,387.435
+		C36.334,386.971,36.334,386.449,36.334,385.92z M440.979,420.597H71.021c-6.281,0-12.158-1.651-17.174-4.552l147.978-128.959
+		l13.815,12.018c11.561,10.046,26.028,15.134,40.36,15.134c14.406,0,28.872-5.088,40.432-15.134l13.808-12.018l147.92,128.959
+		C453.137,418.946,447.26,420.597,440.979,420.597z M475.666,385.92c0,0.529,0,1.051-0.068,1.515L335.346,265.221L475.666,142.8
+		V385.92z"
+                    />
+                  </g>
+                </svg>
+                <input
+                  type="text"
+                  class="newsletter__input"
+                  placeholder="Email Address"
+                />
+                <button class="newsletter__submit">
+                  <svg
+                    fill="#000000"
+                    width="32px"
+                    height="32px"
+                    viewBox="0 0 32 32"
+                    id="icon"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <defs>
+                      <style>
+                        .cls-1 {
+                          fill: none;
+                        }
+                      </style>
+                    </defs>
+                    <title>send</title>
+                    <path
+                      d="M27.45,15.11l-22-11a1,1,0,0,0-1.08.12,1,1,0,0,0-.33,1L7,16,4,26.74A1,1,0,0,0,5,28a1,1,0,0,0,.45-.11l22-11a1,1,0,0,0,0-1.78Zm-20.9,10L8.76,17H18V15H8.76L6.55,6.89,24.76,16Z"
+                    />
+                    <rect
+                      id="_Transparent_Rectangle_"
+                      data-name="&lt;Transparent Rectangle&gt;"
+                      class="cls-1"
+                      width="32"
+                      height="32"
+                    />
+                  </svg>
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <div class="newsletter__baner">
+            <img src="./image/tent.png" alt="" class="newsletter__img" />
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__section-top">
+          <div class="footer__info-col">
+            <div class="footer__brand-summary">
+              <h2 class="footer__title footer__title--brand">
+                Discover Unique Stays & Outdoor Adventures.
+              </h2>
+              <p class="footer__caption">
+                Explore and book unique camping experiences on ranches, nature
+                preserves, farms, vineyards, and public campgrounds across the
+                U.S. Find everything from secluded tent camping and cozy cabins
+                to luxury glamping tents, RV parks, and tiny houses. glamping
+                tents and more.
+              </p>
+            </div>
+
+            <div class="footer__app-download">
+              <h3 class="footer__title footer__title--app-download">
+                Download Our App
+              </h3>
+              <div class="footer__app-links">
+                <a href="#" class="footer__app-link footer__app-link--apple">
+                  <img
+                    class="footer__app-img"
+                    src="./image/app-store-apple.jpg"
+                    alt="Download on the App Store"
+                  />
+                </a>
+                <a href="#" class="footer__app-link footer__app-link--google">
+                  <img
+                    class="footer__app-img"
+                    src="./image/google-play.jpg"
+                    alt="Get it on Google Play"
+                  />
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer__links-group">
+            <div class="footer__link-column">
+              <h3 class="footer__title footer__title--column">Company Info</h3>
+              <ul class="footer__list">
+                <li class="footer__item">
+                  <a href="/about" class="footer__link">About Us</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/careers" class="footer__link">Careers</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/media" class="footer__link">Media Center</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/accessibility" class="footer__link"
+                    >Accessibility</a
+                  >
+                </li>
+                <li class="footer__item">
+                  <a href="/sitemap" class="footer__link">Site Map</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="footer__link-column">
+              <h3 class="footer__title footer__title--column">
+                Support & Policies
+              </h3>
+              <ul class="footer__list">
+                <li class="footer__item">
+                  <a href="/help" class="footer__link">Help Center</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/rules" class="footer__link">Rules & Policies</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/contact" class="footer__link">Contact Us</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/safety" class="footer__link">Trust & Safety</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/privacy" class="footer__link">Privacy Policy</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="footer__link-column">
+              <h3 class="footer__title footer__title--column">Resources</h3>
+              <ul class="footer__list">
+                <li class="footer__item">
+                  <a href="/hosting" class="footer__link">Become a Host</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/gift-cards" class="footer__link">Gift Cards</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/discover" class="footer__link"
+                    >Discover Destinations</a
+                  >
+                </li>
+                <li class="footer__item">
+                  <a href="/blog" class="footer__link">Read Our Blog</a>
+                </li>
+                <li class="footer__item">
+                  <a href="/affiliates" class="footer__link"
+                    >Affiliate Program</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <p class="footer__copyright">
+          © 2025 Outdoor Booking Inc. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="./script/app.js"></script>
+  </body>
+</html>
